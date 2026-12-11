@@ -408,3 +408,4 @@ npm run build
 docker run -d --name redis -p 6379:6379 redis:7-alpine
 NIMBUS_EL_RPC=... LODESTAR_EL_RPC=... REDIS_URL=redis://127.0.0.1:6379 npm start
 ```
+
